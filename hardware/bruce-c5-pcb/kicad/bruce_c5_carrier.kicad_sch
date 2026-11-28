@@ -1,0 +1,26 @@
+(kicad_sch
+  (version 20231120)
+  (generator "eeschema")
+  (generator_version "9.0")
+  (uuid "af8e2c1b-0001-4000-8000-000000000001")
+  (paper "A3")
+  (title_block
+    (title "Bruce C5 Carrier")
+    (date "2026-11-28")
+    (rev "A0")
+    (company "hardware/bruce-c5-pcb")
+    (comment 1 "Scaffold — place symbols per docs/SCHEMATIC.md")
+    (comment 2 "Female sockets for all male-header modules")
+  )
+  (lib_symbols)
+  (text "Bruce C5 Carrier — schematic scaffold\n\n1. Add ESP32-C5-WROOM-1 symbol\n2. Add female pin-socket connectors (see SCHEMATIC.md pin tables)\n3. Add USB-C, LDO, SS-12F15, passives from BOM.csv\n4. Wire nets to match docs/PINMAP.md (Bruce esp32-c5-tft)\n\nFull pin tables live in: ../docs/SCHEMATIC.md"
+    (exclude_from_sim no)
+    (at 50.8 50.8 0)
+    (effects (font (size 2 2)) (justify left top))
+    (uuid "af8e2c1b-0001-4000-8000-000000000010")
+  )
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+  (embedded_fonts no)
+)

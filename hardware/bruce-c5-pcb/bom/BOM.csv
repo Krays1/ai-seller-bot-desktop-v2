@@ -1,0 +1,35 @@
+Item,Qty,Reference,Value,Footprint,LCSC_or_DigiKey_hint,Notes
+1,1,U1,ESP32-C5-WROOM-1-N8R2,Espressif_ESP32-C5-WROOM-1,Espressif,Soldered MCU; pick flash/PSRAM variant
+2,1,U2,AP2112K-3.3TRG1,SOT-23-5,C51118,3.3V LDO >=600mA; prefer 1A class
+3,1,J_USB,USB-C 16P female,USB_C_Receptacle_USB2.0_16P,C165948,5V + USB Serial/JTAG
+4,1,J_TFT,Conn_01x14_Female 2.54mm,PinSocket_1x14_P2.54mm,C124327,Female socket for 2.8in ILI9341 V1.2 male header
+5,1,J_CC1101,Conn_01x08_Female 2.54mm,PinSocket_1x08_P2.54mm,C124378,Female socket for CC1101 SMA module
+6,1,J_NRF24,Conn_02x04_Female 2.54mm,PinSocket_2x04_P2.54mm,C124401,Female socket for NRF24L01+PA+LNA
+7,1,J_PN532,Conn_01x04_Female 2.54mm,PinSocket_1x04_P2.54mm,C124374,Female socket for PN532 I2C header
+8,1,J_GPS,Conn_01x04_Female 2.54mm,PinSocket_1x04_P2.54mm,C124374,Female socket for GY-NEO6MV2
+9,1,J_IRTX,Conn_01x03_Female 2.54mm,PinSocket_1x03_P2.54mm,C124373,Female socket for IR TX module
+10,1,J_IRRX,Conn_01x03_Female 2.54mm,PinSocket_1x03_P2.54mm,C124373,Female socket for IR RX module
+11,1,J_NAV,Conn_01x08_Female 2.54mm,PinSocket_1x08_P2.54mm,C124378,Female socket for 5-way nav module
+12,5,SW1-SW5,SS-12F15 SPDT panel,SS12F15_Panel,Gebildet pack,VCC rails on left edge
+13,2,J_SMA1/J_SMA2,SMA edge jack female,SMA_Edge_TH,optional,Only if modules lack onboard SMA
+14,1,C1,10uF 16V,0805,C15850,LDO input
+15,1,C2,100uF 16V,CaseD_or_1206,C96446,LDO output bulk
+16,1,C3,100nF,0402/0603,C1525,LDO bypass
+17,1,C4,100uF 6.3V,1206_or_electrolytic,C96446,At NRF24 VCC pins
+18,4,C5-C8,100nF,0402,C1525,Decoupling near C5
+19,2,R1/R2,5.1k,0402,C25905,USB CC pull-downs
+20,1,R3,10k,0402,C25741,EN pull-up
+21,1,R4,10k,0402,C25741,BOOT pull-up optional
+22,1,SW_BOOT,6x6 tact,SW_Push_6mm,C127015,GPIO0 to GND
+23,1,SW_RST,6x6 tact,SW_Push_6mm,C127015,EN to GND
+24,1,Q1,2N7002,SOT-23,C8545,Optional TFT backlight switch from GPIO25
+25,1,R5,100R,0402,C25077,BL series if Q1 used
+26,4,MH1-MH4,M3 mounting,MountingHole_3.2mm,,Corners
+27,1,PCB,100x130mm 4-layer FR4 1.6mm,,PCBWay,ENIG preferred
+28,1,MOD_TFT,2.8 TFT SPI 240x320 V1.2 red ILI9341+touch,,user-supply,Male 14-pin plugs into J_TFT
+29,1,MOD_CC1101,CC1101 SMA module,,user-supply,Male 8-pin plugs into J_CC1101
+30,1,MOD_NRF24,NRF24L01+PA+LNA + antenna,,user-supply,Male 2x4 plugs into J_NRF24
+31,1,MOD_PN532,PN532 NFC V3,,user-supply,Male 4-pin I2C plugs into J_PN532
+32,1,MOD_GPS,GY-NEO6MV2 + ceramic ant,,user-supply,Male 4-pin plugs into J_GPS
+33,1,MOD_IR,IR TX+RX 38kHz kit,,user-supply,Male 3-pin each into J_IRTX/J_IRRX
+34,1,MOD_NAV,5-way nav module 25x41,,user-supply,Male 8-pin plugs into J_NAV
